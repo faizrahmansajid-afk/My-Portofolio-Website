@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% block title %}Project{% endblock %}
+{% block content %}
+   
+    <header>
+     <h1>MY PROJECTS</h1>
+   <p>Berikut adalah beberapa project yang pernah saya buat</p>
+      <form action="{{ url_for('search') }}" method="get">
+            <label for="project-query">Cari proyek:</label>
+            <input id="project-query" type="search" name="q" placeholder="Nama proyek">
+            <button type="submit">Cari</button>
+        </form>
+    </header>
+   
+        <main class="project-gallery">
+         <div class="project-card">
+            <img src="images/project.png" alt=""
+            <h2>Finance Tracker</h2>
+            <p>Aplikasi untuk mencatat keuangan, saldo, pendapatan dan pengeluaran</p>
+            <nav>
+                 <button><a href="finance.html">View Project</a></button>
+            </nav>
+        </div>
+    </div>
+
+{% endblock %}
